@@ -1,0 +1,3 @@
+# Pure-Python only: installs on Termux without Rust/C compilers.
+# httpx (used by ai_engine.py and media_gen.py) comes bundled with python-telegram-bot.
+python-telegram-bot>=21.6,<22
